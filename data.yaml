@@ -1,0 +1,7 @@
+names:
+  0: player
+  1: ball
+  2: event_labels
+path: .
+train: train.txt
+val: val.txt

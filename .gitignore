@@ -1,0 +1,12 @@
+# job schedule files for hpc
+*.slurm
+
+# trained models
+*.pt
+
+.DS_Store
+
+notes.md
+
+idun_outputs/*
+runs/*
